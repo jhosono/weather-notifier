@@ -1,0 +1,12 @@
+requests
+schedule
+python-dotenv
+discord.py
+aiohttp==3.10.11
+matplotlib==3.8.4
+openmeteo-requests
+requests-cache
+retry-requests
+pandas
+fastapi
+uvicorn[standard]

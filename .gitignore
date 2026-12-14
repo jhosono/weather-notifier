@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+
+# runtime state / generated data
+.cache.sqlite
+history.json
+__pycache__/
+*.pyc
+
+# local venv (recreate via requirements.txt on new deploys)
+env/
+
+# empty/unused
+deploy.tar.gz
+
+# Per-user settings contain Discord IDs and personal preferences
+user_settings.json

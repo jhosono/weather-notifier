@@ -1,0 +1,9 @@
+{
+    "openweathermap_api_key": "YOUR_API_KEY_HERE",
+    "discord_webhook_url": "YOUR_WEBHOOK_URL_HERE",
+    "city_name": "Tokyo,JP",
+    "notification_hours": [
+        "07:00",
+        "19:00"
+    ]
+}

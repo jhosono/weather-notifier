@@ -1,0 +1,14 @@
+[Unit]
+Description=Weather Notifier Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h
+ExecStart=%h/.venv/bin/python %h/main.py
+Restart=always
+RestartSec=10
+EnvironmentFile=-%h/.env
+
+[Install]
+WantedBy=default.target
